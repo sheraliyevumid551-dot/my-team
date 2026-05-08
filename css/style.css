@@ -1,0 +1,430 @@
+@import url("./fonts.css");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: auto;
+}
+
+:root {
+  --midnight-green: #014e56;
+  --light-coral: #f67e7e;
+  --white: #fff;
+  --rapture-blue: #79c8c7;
+  --police-blue: #2c6269;
+  --deep-jungle-green: #004047;
+  --sacramento-state-green: #012f34;
+  --dark-green: #002529;
+
+  --livvic: "Livvic";
+}
+
+.btn {
+  border: 2px solid var(--white);
+  padding: 11px 33px;
+  border-radius: 24px;
+  font-family: var(--livvic);
+  color: var(--white);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 155.556% */
+  transition: 0.5s;
+}
+
+.btn:active {
+  background: var(--white);
+  color: var(--dark-green);
+}
+
+.btn2 {
+  border: 2px solid var(--sacramento-state-green);
+  padding: 11px 33px;
+  border-radius: 24px;
+  font-family: var(--livvic);
+  color: var(--sacramento-state-green);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 155.556% */
+  transition: 0.5s;
+}
+
+.btn2:active {
+  background: var(--sacramento-state-green);
+  color: var(--white);
+}
+
+.header {
+  background: var(--midnight-green);
+  height: 100vh;
+  padding: 73px 0 0 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  display: flex;
+  column-gap: 80px;
+  align-items: center;
+}
+
+.header__lists {
+  display: flex;
+  column-gap: 40px;
+}
+
+.header__link {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 155.556% */
+}
+
+.header__content {
+  margin-top: 129px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__content__desc {
+  max-width: 445px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 79px;
+}
+
+.header__content__title {
+  max-width: 635px;
+  width: 100%;
+  color: var(--white);
+  font-family: var(--livvic);
+  font-size: 100px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100px; /* 100% */
+}
+
+.header__content__span {
+  color: var(--light-coral);
+}
+
+.header__content__text {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 155.556% */
+}
+
+.line {
+  width: 50px;
+  height: 4px;
+  background: var(--rapture-blue);
+}
+
+/* main start */
+
+.main {
+}
+
+.service {
+  background: var(--sacramento-state-green);
+  padding: 140px 0;
+}
+
+.main__teams {
+  display: flex;
+  justify-content: space-between;
+}
+
+.line2 {
+  width: 50px;
+  height: 4px;
+  background: var(--light-coral);
+}
+
+.main__teams__title {
+  display: flex;
+  flex-direction: column;
+  row-gap: 54px;
+}
+.teams__title {
+  max-width: 445px;
+  width: 100%;
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+
+.main__services {
+  max-width: 540px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 32px;
+  align-items: center;
+}
+
+.main__service__item {
+  display: flex;
+  column-gap: 46px;
+}
+
+.service__item__icon {
+  position: relative;
+  z-index: 2;
+}
+
+.service__bg {
+  width: 56px;
+  height: 56px;
+  background: var(--police-blue);
+  border-radius: 50%;
+  position: absolute;
+  right: -20px;
+  top: 10px;
+  z-index: -1;
+}
+
+.service__item__desc {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.service__item__title {
+  color: var(--light-coral);
+  font-family: var(--livvic);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+.service__item__text {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+
+.stories {
+  background: var(--deep-jungle-green);
+  padding: 140px 0;
+}
+
+.stories__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 66px;
+}
+
+.stories__title {
+  max-width: 932px;
+  width: 100%;
+  text-align: center;
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.stories__contents {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 30px;
+  z-index: 2;
+}
+
+.stories__span {
+  color: var(--rapture-blue);
+}
+
+.stories__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.stories__content__img {
+  width: 67px;
+  z-index: -1;
+  position: absolute;
+  top: -30px;
+}
+.stories__content__image {
+  width: 62px;
+}
+.stories__content__text {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.stories__content__desc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 8px;
+  margin: 24px 0 32px 0;
+}
+
+.stories__content__title {
+  color: var(--rapture-blue);
+  font-family: var(--livvic);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.stories__content__span {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.ready {
+  background: var(--light-coral);
+  padding: 76px 0;
+}
+
+.ready__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ready__content__title {
+  color: var(--sacramento-state-green);
+  font-family: var(--livvic);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+/* main end */
+
+/* footer start */
+
+.footer {
+  background: var(--dark-green);
+}
+
+.footer__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 51px 0 45px;
+}
+
+.footer__content__desc {
+  display: flex;
+  align-items: center;
+  column-gap: 125px;
+}
+
+.footer__logo {
+  display: flex;
+  flex-direction: column;
+  row-gap: 25px;
+}
+
+.footer__lists {
+  display: flex;
+  column-gap: 40px;
+}
+
+.footer__link {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+.footer__desc p {
+  max-width: 445px;
+  width: 100%;
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  row-gap: 51px;
+}
+
+.footer__icons {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 16px;
+}
+
+.footer__icon {
+  color: var(--white);
+  transition: 0.5s;
+}
+.footer__icon:active {
+  color: var(--light-coral);
+}
+
+.footer__span {
+  color: var(--white);
+  font-family: var(--livvic);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  text-align: right;
+}
+/* footer end */
